@@ -4,4 +4,4 @@ This is SmokeDetector-ng (that is, "SmokeDetector: Next Generation"). It's a rew
  - ...yep.
 
 ## Developer Documentation
- - ...yep.
+ - [Database Migrations](https://github.com/Charcoal-SE/SmokeDetector-ng/wiki/Database-Migrations)

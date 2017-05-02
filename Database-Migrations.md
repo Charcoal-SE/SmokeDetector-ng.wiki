@@ -38,3 +38,5 @@ You need to do two things:
     ```
 
 You'll now need to run your migration to apply the changes to your local database. From the `bin/` directory, run `python3 run_migrations.py` - any errors will be pointed out to you, and the migration will not be marked done until it has run successfully without errors.
+
+**Once you've run your migration** (not before), update `SCHEMA_VERSION` in `src/database.py` to be the same as your migration filename, without the `.py`.
